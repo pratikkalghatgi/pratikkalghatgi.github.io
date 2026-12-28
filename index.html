@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Pratik Kalghatgi</title>
-<meta name="description" content="Pratik Kalghatgi, MBA candidate in finance at Stevens Institute of Technology.">
+<meta name="description" content="Pratik Kalghatgi: MBA in Finance candidate at Stevens Institute of Technology and CFA Level II candidate, focused on valuation, financial modeling and investment analysis.">
+<link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#eef2f2);--mute:light-dark(#50575e,#a9b5b7);--rule:light-dark(#d3d7d9,#2c383b);--teal:light-dark(#0b5d63,#7cc9cd);--field:light-dark(#0b5d63,#0a3f44)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#1d1f22;--mute:#5e6268;--rule:#dddcd7;--teal:#2f3338;--accent:#8a7346;--field:#f4f3f0;--field2:#ebeae6;--slate:#6e737a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -18,78 +18,41 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 </style></head><body>
 
 <style>
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:8px}
+.top{border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:8px}
 .top a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.top a:hover{color:var(--teal)}
 .top nav{display:flex;gap:22px;font-size:15px}.top>a{font:19px "Libre Caslon Text",Georgia,serif}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--field);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--field);color:var(--ink);border-bottom:1px solid var(--rule)}
 .hero img{width:100%;height:100%;min-height:460px;max-height:660px;object-fit:cover;object-position:50% 20%;display:block}
 .hero div{padding:clamp(28px,5vw,72px);align-self:center}
-.hero h1{font-size:clamp(36px,5vw,52px);line-height:1.05}
-.hero p{font-size:clamp(17px,1.7vw,20px);line-height:1.55;margin-top:20px;max-width:36em}
+.hero h1{font-size:clamp(36px,5vw,52px);line-height:1.05}.hero h1::after{content:"";display:block;width:56px;height:2px;background:var(--accent);margin-top:22px}
+.hero p{font-size:clamp(17px,1.7vw,20px);line-height:1.55;margin-top:20px;max-width:36em;color:#3a3d42}
 .hero .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero .links a{color:#fff;border:1px solid #ffffff90;padding:10px 18px;min-height:44px;text-decoration:none;font-weight:500}
-.hero .links a:first-child{background:#fff;color:#0b5d63}.hero a:focus-visible{outline-color:#fff}
+.hero .links a{color:var(--ink);border:1px solid var(--ink);padding:10px 18px;min-height:44px;text-decoration:none;font-weight:500}
+.hero .links a:first-child{background:var(--ink);color:#fff}
 @media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{min-height:0;aspect-ratio:1/.95}.top nav{gap:18px}}
 </style>
-<header class="top band"><a href="#top">Pratik Kalghatgi</a><nav aria-label="Sections"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<header class="top band"><a href="#top">Pratik Kalghatgi</a><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
 <main id="top">
 <section class="hero"><img src="photo.jpg" width="1000" height="1000" alt="Portrait of Pratik Kalghatgi in a grey blazer">
-<div><h1>Pratik Kalghatgi</h1><p>MBA candidate in finance at Stevens Institute of Technology. Before that, six years in B2B sales, account management and team leadership, built on a mechanical engineering degree.</p><p>Looking for roles in investment banking, corporate development and corporate finance from May 2027.</p>
+<div><h1>Pratik Kalghatgi</h1><p>MBA in Finance candidate at Stevens Institute of Technology and CFA Level II candidate. Before the MBA I spent six years on the commercial side of industrial and digital businesses, building ROI and payback cases for client CAPEX decisions, analyzing return on ad spend and managing revenue portfolios.</p><p>Today I build valuation models and analyze companies, and I have invested in equities for about six years. I am looking for roles in investment banking, corporate development, corporate finance and FP&amp;A from May 2027.</p>
 <div class="links" style="padding:0"><a href="#projects">See my projects</a><a href="https://www.linkedin.com/in/pratikkalghatgi">LinkedIn</a></div></div></section>
 
 <style>
-.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 72px}
-.about p+p{margin-top:16px}.about dl{margin:0;border-top:2px solid var(--ink)}
-.about dl div{padding:14px 0;border-bottom:1px solid var(--rule)}dt{font-weight:600}dd{margin:2px 0 0;color:var(--mute)}
-@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="about"><h2>From steam audits to valuation</h2><div class="about"><div>
-<p>Early in my career I walked factory floors, auditing steam systems and building the payback case for each fix. Later I ran sales territories and client portfolios, where the question was the same: is this worth the money?</p>
-<p>My interest in markets took hold at IndiaMART, when the company went public and I watched colleagues benefit from the IPO. I have been investing in equities for about six years and trading options for about two.</p>
-<p>The MBA and the CFA Program are how I am turning that into a career in finance.</p></div>
-<dl><div><dt>MBA, Finance</dt><dd>Stevens Institute of Technology, Hoboken. Expected May 2027</dd></div>
-<div><dt>B.E., Mechanical Engineering</dt><dd>Dayananda Sagar College of Engineering, Bengaluru. May 2019</dd></div>
-<div><dt>CFA Program</dt><dd>Passed Level I. Level II candidate</dd></div>
-<div><dt>Certifications</dt><dd>CFI FMVA, Bloomberg Market Concepts, Wall Street Prep Financial Statement Modeling</dd></div></dl></div></section>
-
-<style>
-#work{padding-top:0}
-.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,3fr) minmax(0,7fr);gap:8px 36px;padding:26px 0;border-top:1px solid var(--rule)}
-.job:first-of-type{border-top:2px solid var(--ink)}
-.job .big{font-size:clamp(32px,3.6vw,44px);color:var(--teal)}.job small{display:block;font-size:14px;color:var(--mute);line-height:1.45;margin-top:4px}
-.job ul{margin:0;padding-left:18px}.job li+li{margin-top:8px}
-@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.job ul{grid-column:1/-1;margin-top:8px}}
-</style>
-<section class="band" id="work"><h2>Work experience</h2>
-<article class="job"><div><h3>Stevens Institute of Technology</h3><small>Graduate and Research Assistant, Hoboken<br>May 2026 to present</small></div><div><div class="big">850</div><small>GitHub contributors classified for ICO research, approximately</small></div>
-<ul><li>Research assistant: analyzed GitHub commit data across more than 100 blockchain ICO projects, using statistical analysis to identify contribution patterns.</li><li>Teaching assistant and grader: Statistics, Human Centered Design of AI Artifacts, and Organizational Behavior.</li></ul></article>
-<article class="job"><div><h3>REA Group (Housing.com)</h3><small>Senior Account Manager, Bengaluru<br>Mar 2023 to Jul 2025</small></div><div><div class="big">$200K</div><small>in annual revenue, approximately, from more than 60 accounts</small></div>
-<ul><li>Performed ROI analysis on client campaigns, comparing ad spend with closings and conversion rates, worked with the marketing team to optimize spend and targeting, and presented results and recommendations to clients.</li><li>Allocated client budgets across more than 100 live properties and tracked performance by location and buyer budget.</li><li>Met monthly revenue targets and exceeded them at quarter ends.</li><li>Earned the MVP award three times.</li></ul></article>
-<article class="job"><div><h3>IndiaMART InterMESH</h3><small>Team Manager, Bengaluru<br>Feb 2022 to Mar 2023</small></div><div><div class="big">270</div><small>client onboarding target beaten in 7.5 months instead of 9</small></div>
-<ul><li>Led a new sales team of five to seven people to 40 to 45 client onboardings a month, a branch record.</li><li>Tracked team KPIs against target and client performance.</li><li>Earned early promotion to Senior Account Manager, Key Accounts, taking over a portfolio with an annual target of approximately $500K.</li></ul></article>
-<article class="job"><div><h3>Forbes Marshall</h3><small>Marketing Engineer, Bengaluru<br>Mar 2021 to Feb 2022</small></div><div><div class="big">$450K</div><small>in revenue, approximately, exceeding the annual target</small></div>
-<ul><li>Built ROI and payback analyses weighing equipment cost against projected savings, benchmarked against competitor proposals.</li><li>Managed more than 50 OEM and distributor accounts across Karnataka, serving the dairy, brewery and rice industries.</li></ul></article>
-<article class="job"><div><h3>Armstrong International</h3><small>Solution Sales Engineer, Visakhapatnam<br>Sep 2019 to Mar 2021</small></div><div><div class="big">$400K</div><small>in projected annual fuel savings, approximately, from more than 15 energy audits</small></div>
-<ul><li>Quantified savings from heat recovery, flash steam and fuel cost, building business cases with five year projections to support CAPEX investment decisions at pharmaceutical, chemical, food and beverage, and power plants.</li><li>Designed and sized steam systems for new plant expansions, from P&amp;IDs to valves, steam traps and heat pumps.</li><li>Generated over $293K in revenue.</li></ul></article>
-<article class="job"><div><h3>IndiaMART InterMESH</h3><small>Sales Executive, Bengaluru<br>Jun 2019 to Sep 2019</small></div><div><div class="big">120+</div><small>B2B clients engaged each day by phone and on site</small></div>
-<ul><li>First role after engineering: signing up businesses and improving the quality of their leads.</li></ul></article></section>
-
-<style>
-#projects{background:var(--field);color:#fff}#projects a{color:#fff}#projects a:focus-visible,#projects input:focus-visible{outline-color:#fff}
+#projects{background:var(--field2);color:var(--ink)}#projects a{color:var(--ink)}
 .lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 60px;align-items:start}
-.lab p{margin-top:14px}.lab ul{list-style:none;margin:22px 0 0;padding:0}.lab li{border-top:1px solid #ffffff45;padding:12px 0}.lab li a{font-weight:600}
-.model{background:var(--bg);color:var(--ink);padding:clamp(18px,2.6vw,30px)}
+.lab p{margin-top:14px}.lab ul{list-style:none;margin:22px 0 0;padding:0}.lab li{border-top:1px solid #cfcdc7;padding:12px 0}.lab li a{font-weight:600}
+.model{background:var(--bg);color:var(--ink);padding:clamp(18px,2.6vw,30px);border:1px solid var(--rule);box-shadow:0 1px 2px #0000000d,0 8px 24px #0000000f}
 .model p{margin:6px 0 0;font-size:14px;color:var(--mute)}
 .model label{display:flex;justify-content:space-between;font-size:15px;margin-top:16px}.model output{font-weight:600}
-.model input{width:100%;height:44px;margin:0;accent-color:var(--teal)}
+.model input{width:100%;height:44px;margin:0;accent-color:var(--ink)}
 #bars{display:flex;align-items:flex-end;gap:4px;height:150px;margin-top:14px;border-bottom:1px solid var(--ink)}
-#bars i{flex:1;background:var(--teal);opacity:.55}#bars i:last-child{flex:2;opacity:1}
+#bars i{flex:1;background:var(--slate)}
 .ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:5px}
 .model table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px;font-variant-numeric:tabular-nums}
 .model caption{text-align:left;font-weight:600;padding-bottom:6px}.model th,.model td{text-align:right;padding:7px 4px;border-top:1px solid var(--rule);font-weight:400}.model th{color:var(--mute)}.model th:first-child{text-align:left}
-.model td.on{background:var(--teal);color:var(--bg);font-weight:600}
+.model td.on{background:var(--ink);color:#fff;font-weight:600}
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:clamp(40px,5vw,64px)}
-.more article{border-top:2px solid #fff;padding-top:18px}.more p{margin-top:10px}
+.more article{border-top:2px solid var(--accent);padding-top:18px}.more p{margin-top:10px}
 @media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}@media(max-width:640px){.more{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="projects"><h2>Projects</h2><div class="lab"><div><h3>Trading Strategy Lab</h3>
@@ -100,21 +63,58 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 <div class="model"><h3>Try a small DCF</h3><p>Sample company with $100M in revenue, 21% tax and $2 of sales per $1 of capital. Growth fades to the terminal rate over ten years.</p>
 <label for="growth">Year 1 growth <output id="gOut" for="growth"></output></label><input type="range" id="growth" min="4" max="15" step="1" value="10">
 <label for="margin">Operating margin <output id="mOut" for="margin"></output></label><input type="range" id="margin" min="12" max="35" step="1" value="20">
-<div id="bars" role="img" aria-label="Present value of cash flow by year, with terminal value last"></div><div class="ax"><span>Present value, years 1 to 10</span><span id="tv"></span></div>
+<div id="bars" role="img" aria-label="Present value of free cash flow, years 1 to 10"></div><div class="ax"><span>Year 1</span><span>Present value of free cash flow, $M</span><span>Year 10</span></div><p id="tv"></p>
 <table><caption>Enterprise value, $M</caption><thead id="th"></thead><tbody id="tb"></tbody></table></div></div>
 <div class="more"><article><h3>Apple three statement model</h3><p>Linked forecasts of revenue, margin, CAPEX and working capital, feeding a DCF with sensitivity to WACC and terminal growth.</p></article>
 <article><h3>Buffett’s bid for Media General’s newspapers</h3><p>Group case report for Corporate Finance at Stevens. I owned the DCF valuation and its exhibit.</p></article>
 <article><h3>Who builds ICO projects?</h3><p>Research assistant work using GitHub commit data to classify about 850 contributors as internal or external developers.</p></article></div></section>
 
 <style>
-.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px}.sk div{border-top:2px solid var(--ink);padding-top:16px}.sk ul{list-style:none;margin:12px 0 0;padding:0}.sk li{padding:8px 0;border-bottom:1px solid var(--rule)}
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 72px}
+.about p+p{margin-top:16px}.about dl{margin:0;border-top:2px solid var(--accent)}
+.about dl div{padding:14px 0;border-bottom:1px solid var(--rule)}dt{font-weight:600}dd{margin:2px 0 0;color:var(--mute)}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about"><h2>An operator with analytical depth</h2><div class="about"><div>
+<p>I came to finance from the operating side. As an engineer and account manager I built the numbers behind client decisions: energy audit business cases with five year savings projections, payback analyses weighed against competitor proposals, and ROI analysis of advertising spend. The question was always the same: is this worth the money?</p>
+<p>My interest in markets took hold at IndiaMART, when the company went public and I watched colleagues benefit from the IPO. I have been investing in equities for about six years and trading options for about two.</p>
+<p>At Stevens I am adding the formal toolkit: an MBA in Finance, the CFA Program, financial modeling certifications and research on blockchain ICO projects.</p></div>
+<dl><div><dt>MBA, Finance</dt><dd>Stevens Institute of Technology, Hoboken. Expected May 2027. Coursework in financial statement analysis, corporate finance, investment management and derivatives</dd></div>
+<div><dt>B.E., Mechanical Engineering</dt><dd>Dayananda Sagar College of Engineering, Bengaluru. May 2019</dd></div>
+<div><dt>CFA Program</dt><dd>Passed Level I. Level II candidate</dd></div>
+<div><dt>Certifications</dt><dd>CFI FMVA, Bloomberg Market Concepts, Wall Street Prep Financial Statement Modeling, Wall Street Prep DCF Modeling</dd></div></dl></div></section>
+
+<style>
+#work{padding-top:0}
+.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,3fr) minmax(0,7fr);gap:8px 36px;padding:26px 0;border-top:1px solid var(--rule)}
+.job:first-of-type{border-top:2px solid var(--ink)}
+.job .big{font-size:clamp(32px,3.6vw,44px);color:var(--accent)}.job small{display:block;font-size:14px;color:var(--mute);line-height:1.45;margin-top:4px}
+.job ul{margin:0;padding-left:18px}.job li+li{margin-top:8px}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.job ul{grid-column:1/-1;margin-top:8px}}
+</style>
+<section class="band" id="work"><h2>Experience</h2>
+<article class="job"><div><h3>Stevens Institute of Technology</h3><small>Graduate and Research Assistant, Hoboken<br>May 2026 to present</small></div><div><div class="big">850</div><small>GitHub contributors classified for ICO research, approximately</small></div>
+<ul><li>Research assistant: analyzed GitHub commit data across more than 100 blockchain ICO projects in Excel, using statistical analysis to identify contribution patterns and classify about 850 developers as internal or external.</li><li>Teaching assistant and grader: Statistics, Human Centered Design of AI Artifacts, and Organizational Behavior.</li></ul></article>
+<article class="job"><div><h3>REA Group (Housing.com)</h3><small>Senior Account Manager, Bengaluru<br>Mar 2023 to Jul 2025</small></div><div><div class="big">100+</div><small>live client properties whose budgets I allocated and tracked</small></div>
+<ul><li>Performed ROI analysis on client ad spend, measuring closings, call volume and conversion rates, worked with the marketing team to optimize spend and targeting, and presented results and recommendations to clients.</li><li>Allocated client budgets across more than 100 live properties, including one account at $8K to $9K a month, and tracked performance by location and buyer budget.</li><li>Managed a portfolio of more than 60 accounts generating approximately $200K in annual revenue, met monthly targets, exceeded them at quarter ends, and earned the MVP award three times.</li></ul></article>
+<article class="job"><div><h3>IndiaMART InterMESH</h3><small>Team Manager, Bengaluru<br>Feb 2022 to Mar 2023</small></div><div><div class="big">270</div><small>client onboarding target beaten in 7.5 months instead of 9</small></div>
+<ul><li>Led a team of five to seven people to 40 to 45 client onboardings a month, a branch record, tracking team KPIs against target and client performance.</li><li>Earned early promotion to Senior Account Manager, Key Accounts, with an annual target of approximately $500K.</li></ul></article>
+<article class="job"><div><h3>Forbes Marshall</h3><small>Marketing Engineer, Bengaluru<br>Mar 2021 to Feb 2022</small></div><div><div class="big">50+</div><small>OEM and distributor accounts across Karnataka</small></div>
+<ul><li>Built ROI and payback analyses weighing equipment cost against projected savings, benchmarked against competitor proposals, to support client CAPEX decisions.</li><li>Generated approximately $450K in revenue, exceeding the annual target, across accounts serving the dairy, brewery and rice industries.</li></ul></article>
+<article class="job"><div><h3>Armstrong International</h3><small>Solution Sales Engineer, Visakhapatnam<br>Sep 2019 to Mar 2021</small></div><div><div class="big">$400K</div><small>in projected annual fuel savings, approximately, from more than 15 energy audits</small></div>
+<ul><li>Conducted more than 15 energy audits for pharmaceutical, chemical, food and beverage, and power plants, building business cases with five year savings projections to support CAPEX investment decisions.</li><li>Designed and sized steam systems for new plant expansions, from P&amp;IDs to valves, steam traps and heat pumps.</li><li>Generated over $293K in revenue.</li></ul></article>
+<article class="job"><div><h3>IndiaMART InterMESH</h3><small>Sales Executive, Bengaluru<br>Jun 2019 to Sep 2019</small></div><div><div class="big">120+</div><small>B2B clients engaged each day by phone and on site</small></div>
+<ul><li>Engaged 120 to 130 B2B clients a day through calls and on site consultations, and onboarded them digitally.</li></ul></article></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px}.sk div{border-top:2px solid var(--accent);padding-top:16px}.sk ul{list-style:none;margin:12px 0 0;padding:0}.sk li{padding:8px 0;border-bottom:1px solid var(--rule)}
 @media(max-width:640px){.sk{grid-template-columns:minmax(0,1fr)}}
-#contact{background:var(--field);color:#fff}#contact h2{margin-bottom:14px}#contact .mail{display:inline-block;color:#fff;font:clamp(20px,3.6vw,38px)/1.3 "Libre Caslon Text",Georgia,serif;margin-top:22px;overflow-wrap:anywhere}
-#contact .row{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:22px}#contact .row a{color:#fff}#contact button{font:500 16px Inter,sans-serif;min-height:44px;padding:0 18px;background:#fff;color:#0b5d63;border:0;cursor:pointer}#contact :focus-visible{outline-color:#fff}
+#contact{background:var(--field);color:var(--ink);border-top:1px solid var(--rule)}#contact h2{margin-bottom:14px}#contact .mail{display:inline-block;color:var(--ink);font:clamp(20px,3.6vw,38px)/1.3 "Libre Caslon Text",Georgia,serif;margin-top:22px;overflow-wrap:anywhere}
+#contact .row{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:22px}#contact .row a{color:var(--ink)}#contact button{font:500 16px Inter,sans-serif;min-height:44px;padding:0 18px;background:var(--ink);color:#fff;border:0;cursor:pointer}
 footer{font-size:14px;color:var(--mute)}footer.band{padding-block:24px}
 </style>
 <section class="band" id="skills"><h2>Skills</h2><div class="sk"><div><h3>Modeling and valuation</h3><ul><li>Three statement modeling</li><li>Discounted cash flow</li><li>Comparable company analysis</li><li>ROI and CAPEX modeling</li></ul></div>
-<div><h3>Analysis</h3><ul><li>Financial statement analysis</li><li>Sensitivity and scenario analysis</li><li>Campaign ROI analysis</li><li>Payback analysis</li></ul></div>
+<div><h3>Analysis</h3><ul><li>Financial statement analysis</li><li>Sensitivity and scenario analysis</li><li>ROI and payback analysis</li><li>Financial research</li></ul></div>
 <div><h3>Tools</h3><ul><li>Advanced Excel</li><li>Bloomberg Terminal</li><li>PitchBook</li><li>PowerPoint and Salesforce</li></ul></div></div></section>
 <section class="band" id="contact"><h2>Get in touch</h2><p>I am glad to talk about roles, projects or markets. I am based in the New York area.</p>
 <a class="mail" href="mailto:pratik.kalghatgi@gmail.com">pratik.kalghatgi@gmail.com</a><div class="row"><button id="copy" type="button">Copy email</button><a href="tel:+12014231921">(201) 423 1921</a><a href="https://www.linkedin.com/in/pratikkalghatgi">LinkedIn</a></div></section></main>
@@ -126,14 +126,12 @@ const dcf=(g1,m,w,t)=>{let rev=100,pv=[];for(let y=1;y<=10;y++){const g=g1+(t-g1
  pv.push((rev*(1+t)*m*.79-rev*t/2)/(w-t)/(1+w)**10);return pv};
 const sum=a=>a.reduce((x,y)=>x+y,0);
 const draw=()=>{const g=$('growth').value/100,m=$('margin').value/100;$('gOut').textContent=$('growth').value+'%';$('mOut').textContent=$('margin').value+'%';
- const pv=dcf(g,m,.09,.025),max=Math.max(...pv);
- $('bars').innerHTML=pv.map(v=>`<i style="height:${Math.max(1,v/max*100)}%"></i>`).join('');
- $('tv').textContent=`Terminal value, ${Math.round(pv[10]/sum(pv)*100)}% of total`;
+ const pv=dcf(g,m,.09,.025),yrs=pv.slice(0,10),max=Math.max(...yrs.map(Math.abs));
+ $('bars').innerHTML=yrs.map((v,i)=>`<i title="Year ${i+1}: $${v.toFixed(1)}M" style="height:${Math.max(1,Math.abs(v)/max*100)}%${v<0?';opacity:.35':''}"></i>`).join('');
+ $('tv').textContent=`At a 9% WACC and 2.5% terminal growth: years 1 to 10 are worth $${sum(yrs).toFixed(1)}M today, the terminal value $${pv[10].toFixed(1)}M (${Math.round(pv[10]/sum(pv)*100)}% of the $${sum(pv).toFixed(1)}M total).`;
  $('th').innerHTML='<tr><th scope="col">WACC / terminal growth</th>'+T.map(t=>`<th scope="col">${t}%</th>`).join('')+'</tr>';
  $('tb').innerHTML=W.map(w=>`<tr><th scope="row">${w}%</th>`+T.map(t=>`<td${w==9&&t==2.5?' class="on"':''}>${Math.round(sum(dcf(g,m,w/100,t/100)))}</td>`).join('')+'</tr>').join('')};
 ['growth','margin'].forEach(i=>$(i).addEventListener('input',draw));
 $('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('pratik.kalghatgi@gmail.com');e.target.textContent='Copied'}catch{e.target.textContent='Select the address above to copy'}});
-const hot=window.claude?.hot,start=d=>{for(const i of['growth','margin'])if(d?.[i])$(i).value=d[i];draw()};
-hot?.snapshot?.(()=>({growth:$('growth').value,margin:$('margin').value}));
-hot?.ready?hot.ready(start):start(hot?.data);draw();
+draw();
 }</script></body></html>
