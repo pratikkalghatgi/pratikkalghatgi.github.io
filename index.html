@@ -1,125 +1,121 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Pratik Kalghatgi</title>
 <meta name="description" content="Pratik Kalghatgi: MBA in Finance candidate at Stevens Institute of Technology and CFA Level II candidate, focused on valuation, financial modeling and investment analysis.">
-<link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text&display=swap">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#1d1f22;--mute:#5e6268;--rule:#dddcd7;--teal:#2f3338;--accent:#8a7346;--field:#f4f3f0;--field2:#ebeae6;--slate:#6e737a}
+:root{color-scheme:light;--bg:#fff;--soft:#f5f5f7;--soft2:#ececf0;--ink:#1d1d1f;--mute:#6e6e73;--rule:#d2d2d7;--accent:#0071e3}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.big{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4vw,42px);margin-bottom:clamp(24px,3vw,40px)}h3{font-size:23px;line-height:1.25}
-p{margin:0;max-width:66ch}a{color:var(--teal);text-underline-offset:4px}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-.band{padding:clamp(44px,6vw,84px) max(16px,calc((100% - 1160px)/2),5vw)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.028em;line-height:1.07;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,84px)}h2{font-size:clamp(32px,4.4vw,56px)}h3{font-size:clamp(19px,1.8vw,22px);letter-spacing:-.02em;line-height:1.25}
+p{margin:0;max-width:62ch}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.sec{padding:clamp(80px,11vw,150px) 0}.soft{background:var(--soft)}
+.lead{font-size:clamp(19px,2vw,24px);line-height:1.42;color:var(--mute);letter-spacing:-.016em}
+.eyebrow{font-size:17px;font-weight:600;color:var(--accent);margin-bottom:12px}
+.nav{position:sticky;top:0;z-index:10;background:#ffffffcc;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid #0000000f}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;flex-wrap:wrap}
+.nav a{color:var(--ink);font-size:14px;display:inline-flex;align-items:center;min-height:44px}.nav a:hover{text-decoration:none;color:var(--accent)}
+.nav .brand{font-weight:600;font-size:16px}.nav nav{display:flex;gap:4px 26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:980px;font-size:16px;font-weight:500;background:var(--accent);color:#fff;transition:background .2s,transform .2s}
+.btn:hover{text-decoration:none;background:#0077ed;transform:translateY(-1px)}.btn.ghost{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.btn.ghost:hover{background:#0071e30d}
+.hero{padding:clamp(64px,9vw,120px) 0 clamp(64px,8vw,110px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,80px);align-items:center}
+.hero p.lead{margin-top:24px}.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:28px;display:block;box-shadow:0 30px 80px #0000001f}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;border-top:1px solid var(--rule);padding-top:36px}
+.stats b{display:block;font-size:clamp(34px,4vw,52px);font-weight:600;letter-spacing:-.04em;line-height:1}.stats span{display:block;color:var(--mute);font-size:15px;margin-top:8px}
+.card{background:var(--bg);border-radius:24px;padding:clamp(26px,3vw,40px);box-shadow:0 2px 6px #0000000a,0 12px 40px #00000010;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card:hover{transform:translateY(-4px);box-shadow:0 4px 10px #0000000d,0 22px 60px #00000018}
+.feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center;margin-top:48px}
+.feature ul{list-style:none;margin:22px 0 0;padding:0}.feature li{padding:14px 0;border-top:1px solid var(--rule)}.feature li a{font-weight:600}
+.feature li span{display:block;color:var(--mute);font-size:15px;margin-top:2px}
+.model h3{margin-bottom:6px}.model p{font-size:14px;color:var(--mute)}
+.model label{display:flex;justify-content:space-between;font-size:15px;margin-top:18px}.model output{font-weight:600}
+.model input{width:100%;height:44px;margin:0;accent-color:var(--accent)}
+#bars{display:flex;align-items:flex-end;gap:5px;height:140px;margin-top:16px}
+#bars i{flex:1;background:linear-gradient(#1d1d1f,#6e6e73);border-radius:5px 5px 0 0;transition:height .4s cubic-bezier(.2,.7,.2,1)}
+.ax{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:6px}
+.model table{width:100%;border-collapse:collapse;margin-top:18px;font-size:14px;font-variant-numeric:tabular-nums}
+.model caption{text-align:left;font-weight:600;padding-bottom:6px}.model th,.model td{text-align:right;padding:7px 4px;border-top:1px solid var(--soft2);font-weight:400}.model th{color:var(--mute)}.model th:first-child{text-align:left}
+.model td.on{background:var(--ink);color:#fff;font-weight:600;border-radius:6px}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}.more p{margin-top:10px;color:var(--mute);font-size:16px}
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 80px}.about p+p{margin-top:18px}.about p{color:#424245;font-size:18px}
+dl{margin:0}dl div{padding:16px 0;border-top:1px solid var(--rule)}dt{font-weight:600}dd{margin:2px 0 0;color:var(--mute);font-size:15px}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,7fr);gap:10px 36px;padding:32px 0;border-top:1px solid var(--rule)}
+.job .big{font-size:clamp(36px,4vw,52px);font-weight:600;letter-spacing:-.04em;line-height:1}.job small{display:block;font-size:14px;color:var(--mute);line-height:1.45;margin-top:6px}
+.job ul{margin:0;padding-left:18px;color:#424245;font-size:16px}.job li+li{margin-top:8px}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}.sk ul{list-style:none;margin:14px 0 0;padding:0}.sk li{padding:9px 0;border-top:1px solid var(--soft2);color:#424245}
+.contact{text-align:center}.contact p.lead{margin:18px auto 0}.contact .mail{display:inline-block;font-size:clamp(22px,3.4vw,40px);font-weight:600;letter-spacing:-.03em;margin-top:30px;color:var(--ink);overflow-wrap:anywhere}
+.contact .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px;align-items:center}
+.contact button{font:500 16px Inter,sans-serif;min-height:44px;padding:0 22px;border-radius:980px;background:var(--ink);color:#fff;border:0;cursor:pointer}
+footer{padding:28px 0 40px;font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.hero,.feature,.about{grid-template-columns:minmax(0,1fr)}.hero img{max-width:420px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.more,.sk{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.job ul{grid-column:1/-1;margin-top:8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}*{transition:none!important}}
 </style></head><body>
-
-<style>
-.top{border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:8px}
-.top a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.top a:hover{color:var(--teal)}
-.top nav{display:flex;gap:22px;font-size:15px}.top>a{font:19px "Libre Caslon Text",Georgia,serif}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--field);color:var(--ink);border-bottom:1px solid var(--rule)}
-.hero img{width:100%;height:100%;min-height:460px;max-height:660px;object-fit:cover;object-position:50% 20%;display:block}
-.hero div{padding:clamp(28px,5vw,72px);align-self:center}
-.hero h1{font-size:clamp(36px,5vw,52px);line-height:1.05}.hero h1::after{content:"";display:block;width:56px;height:2px;background:var(--accent);margin-top:22px}
-.hero p{font-size:clamp(17px,1.7vw,20px);line-height:1.55;margin-top:20px;max-width:36em;color:#3a3d42}
-.hero .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero .links a{color:var(--ink);border:1px solid var(--ink);padding:10px 18px;min-height:44px;text-decoration:none;font-weight:500}
-.hero .links a:first-child{background:var(--ink);color:#fff}
-@media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{min-height:0;aspect-ratio:1/.95}.top nav{gap:18px}}
-</style>
-<header class="top band"><a href="#top">Pratik Kalghatgi</a><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<header class="nav"><div class="wrap"><a class="brand" href="#top">Pratik Kalghatgi</a><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
-<section class="hero"><img src="photo.jpg" width="1000" height="1000" alt="Portrait of Pratik Kalghatgi in a grey blazer">
-<div><h1>Pratik Kalghatgi</h1><p>MBA in Finance candidate at Stevens Institute of Technology and CFA Level II candidate. Before the MBA I spent six years on the commercial side of industrial and digital businesses, building ROI and payback cases for client CAPEX decisions, analyzing return on ad spend and managing revenue portfolios.</p><p>Today I build valuation models and analyze companies, and I have invested in equities for about six years. I am looking for roles in investment banking, corporate development, corporate finance and FP&amp;A from May 2027.</p>
-<div class="links" style="padding:0"><a href="#projects">See my projects</a><a href="https://www.linkedin.com/in/pratikkalghatgi">LinkedIn</a></div></div></section>
+<section class="wrap hero">
+<div><p class="eyebrow reveal">MBA in Finance, Stevens Institute of Technology</p>
+<h1 class="reveal">Pratik Kalghatgi</h1>
+<p class="lead reveal">CFA Level II candidate. Before the MBA I spent six years on the commercial side of industrial and digital businesses, building ROI and payback cases for client CAPEX decisions, analyzing return on ad spend and managing revenue portfolios. Today I build valuation models and analyze companies.</p>
+<p class="lead reveal" style="margin-top:14px">Looking for roles in investment banking, corporate development, corporate finance and FP&amp;A from May 2027.</p>
+<div class="ctas reveal"><a class="btn" href="#projects">See my work</a><a class="btn ghost" href="https://www.linkedin.com/in/pratikkalghatgi">LinkedIn</a></div></div>
+<img class="reveal" src="photo.jpg" width="1000" height="1000" alt="Portrait of Pratik Kalghatgi in a grey blazer">
+</section>
+<section class="wrap" style="padding-bottom:clamp(64px,8vw,110px)"><div class="stats">
+<div class="reveal"><b>CFA</b><span>Level I passed, Level II candidate</span></div>
+<div class="reveal"><b>6 yrs</b><span>investing in equities</span></div>
+<div class="reveal"><b>$400K</b><span>projected annual fuel savings identified in 15+ energy audits</span></div>
+<div class="reveal"><b>850</b><span>GitHub contributors classified in ICO research</span></div></div></section>
 
-<style>
-#projects{background:var(--field2);color:var(--ink)}#projects a{color:var(--ink)}
-.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 60px;align-items:start}
-.lab p{margin-top:14px}.lab ul{list-style:none;margin:22px 0 0;padding:0}.lab li{border-top:1px solid #cfcdc7;padding:12px 0}.lab li a{font-weight:600}
-.model{background:var(--bg);color:var(--ink);padding:clamp(18px,2.6vw,30px);border:1px solid var(--rule);box-shadow:0 1px 2px #0000000d,0 8px 24px #0000000f}
-.model p{margin:6px 0 0;font-size:14px;color:var(--mute)}
-.model label{display:flex;justify-content:space-between;font-size:15px;margin-top:16px}.model output{font-weight:600}
-.model input{width:100%;height:44px;margin:0;accent-color:var(--ink)}
-#bars{display:flex;align-items:flex-end;gap:4px;height:150px;margin-top:14px;border-bottom:1px solid var(--ink)}
-#bars i{flex:1;background:var(--slate)}
-.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:5px}
-.model table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px;font-variant-numeric:tabular-nums}
-.model caption{text-align:left;font-weight:600;padding-bottom:6px}.model th,.model td{text-align:right;padding:7px 4px;border-top:1px solid var(--rule);font-weight:400}.model th{color:var(--mute)}.model th:first-child{text-align:left}
-.model td.on{background:var(--ink);color:#fff;font-weight:600}
-.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:clamp(40px,5vw,64px)}
-.more article{border-top:2px solid var(--accent);padding-top:18px}.more p{margin-top:10px}
-@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}@media(max-width:640px){.more{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="projects"><h2>Projects</h2><div class="lab"><div><h3>Trading Strategy Lab</h3>
-<p>An equity research tool I designed with AI assistance. It runs entirely in the browser.</p>
-<ul><li><a href="https://pratikkalghatgi.github.io/trading-strategy-lab/valuation.html">DCF valuation</a><br>Ten year free cash flow model for 12 large U.S. companies, with bull, base and bear cases and a buy below price.</li>
-<li><a href="https://pratikkalghatgi.github.io/trading-strategy-lab/fundamental.html">Fundamental screener</a><br>Filters 467 S&amp;P 500 companies by valuation, returns, leverage and growth, running on sample figures.</li>
-<li><a href="https://pratikkalghatgi.github.io/trading-strategy-lab/technical.html">Strategy simulator</a><br>16 rule based strategies, played candle by candle on simulated prices.</li></ul></div>
-<div class="model"><h3>Try a small DCF</h3><p>Sample company with $100M in revenue, 21% tax and $2 of sales per $1 of capital. Growth fades to the terminal rate over ten years.</p>
+<section class="sec soft" id="projects"><div class="wrap">
+<p class="eyebrow reveal">Projects</p><h2 class="reveal">Valuation, built to be used.</h2>
+<div class="feature"><div><h3 class="reveal" style="font-size:clamp(26px,3vw,36px)">Valuation Desk</h3>
+<p class="lead reveal" style="margin-top:12px;font-size:19px">An equity research tool I designed with AI assistance. It runs entirely in the browser.</p>
+<ul class="reveal"><li><a href="https://pratikkalghatgi.github.io/trading-strategy-lab/screener.html">Screener</a><span>The S&amp;P 100 narrowed with ready made quality and value screens.</span></li>
+<li><a href="https://pratikkalghatgi.github.io/trading-strategy-lab/dcf.html">DCF valuation</a><span>Ten year free cash flow model with bear, base and bull cases and an undervalued or overvalued call.</span></li></ul></div>
+<div class="card model reveal"><h3>Try a small DCF</h3><p>Sample company with $100M in revenue, 21% tax and $2 of sales per $1 of capital. Growth fades to the terminal rate over ten years.</p>
 <label for="growth">Year 1 growth <output id="gOut" for="growth"></output></label><input type="range" id="growth" min="4" max="15" step="1" value="10">
 <label for="margin">Operating margin <output id="mOut" for="margin"></output></label><input type="range" id="margin" min="12" max="35" step="1" value="20">
 <div id="bars" role="img" aria-label="Present value of free cash flow, years 1 to 10"></div><div class="ax"><span>Year 1</span><span>Present value of free cash flow, $M</span><span>Year 10</span></div><p id="tv"></p>
 <table><caption>Enterprise value, $M</caption><thead id="th"></thead><tbody id="tb"></tbody></table></div></div>
-<div class="more"><article><h3>Apple three statement model</h3><p>Linked forecasts of revenue, margin, CAPEX and working capital, feeding a DCF with sensitivity to WACC and terminal growth.</p></article>
-<article><h3>Buffett’s bid for Media General’s newspapers</h3><p>Group case report for Corporate Finance at Stevens. I owned the DCF valuation and its exhibit.</p></article>
-<article><h3>Who builds ICO projects?</h3><p>Research assistant work using GitHub commit data to classify about 850 contributors as internal or external developers.</p></article></div></section>
-
-<style>
-.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 72px}
-.about p+p{margin-top:16px}.about dl{margin:0;border-top:2px solid var(--accent)}
-.about dl div{padding:14px 0;border-bottom:1px solid var(--rule)}dt{font-weight:600}dd{margin:2px 0 0;color:var(--mute)}
-@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="about"><h2>An operator with analytical depth</h2><div class="about"><div>
+<div class="more">
+<div class="card reveal"><h3>Apple three statement model</h3><p>Linked forecasts of revenue, margin, CAPEX and working capital, feeding a DCF with sensitivity to WACC and terminal growth.</p></div>
+<div class="card reveal"><h3>Buffett’s bid for Media General’s newspapers</h3><p>Group case report for Corporate Finance at Stevens. I owned the DCF valuation and its exhibit.</p></div>
+<div class="card reveal"><h3>Who builds ICO projects?</h3><p>Research assistant work using GitHub commit data to classify about 850 contributors as internal or external developers.</p></div></div>
+</div></section>
+<section class="sec" id="about"><div class="wrap"><p class="eyebrow reveal">About</p><h2 class="reveal" style="margin-bottom:48px">An operator with analytical depth.</h2><div class="about reveal"><div>
 <p>I came to finance from the operating side. As an engineer and account manager I built the numbers behind client decisions: energy audit business cases with five year savings projections, payback analyses weighed against competitor proposals, and ROI analysis of advertising spend. The question was always the same: is this worth the money?</p>
 <p>My interest in markets took hold at IndiaMART, when the company went public and I watched colleagues benefit from the IPO. I have been investing in equities for about six years and trading options for about two.</p>
 <p>At Stevens I am adding the formal toolkit: an MBA in Finance, the CFA Program, financial modeling certifications and research on blockchain ICO projects.</p></div>
 <dl><div><dt>MBA, Finance</dt><dd>Stevens Institute of Technology, Hoboken. Expected May 2027. Coursework in financial statement analysis, corporate finance, investment management and derivatives</dd></div>
 <div><dt>B.E., Mechanical Engineering</dt><dd>Dayananda Sagar College of Engineering, Bengaluru. May 2019</dd></div>
 <div><dt>CFA Program</dt><dd>Passed Level I. Level II candidate</dd></div>
-<div><dt>Certifications</dt><dd>CFI FMVA, Bloomberg Market Concepts, Wall Street Prep Financial Statement Modeling, Wall Street Prep DCF Modeling</dd></div></dl></div></section>
-
-<style>
-#work{padding-top:0}
-.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,3fr) minmax(0,7fr);gap:8px 36px;padding:26px 0;border-top:1px solid var(--rule)}
-.job:first-of-type{border-top:2px solid var(--ink)}
-.job .big{font-size:clamp(32px,3.6vw,44px);color:var(--accent)}.job small{display:block;font-size:14px;color:var(--mute);line-height:1.45;margin-top:4px}
-.job ul{margin:0;padding-left:18px}.job li+li{margin-top:8px}
-@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.job ul{grid-column:1/-1;margin-top:8px}}
-</style>
-<section class="band" id="work"><h2>Experience</h2>
-<article class="job"><div><h3>Stevens Institute of Technology</h3><small>Graduate and Research Assistant, Hoboken<br>May 2026 to present</small></div><div><div class="big">850</div><small>GitHub contributors classified for ICO research, approximately</small></div>
+<div><dt>Certifications</dt><dd>CFI FMVA, Bloomberg Market Concepts, Wall Street Prep Financial Statement Modeling, Wall Street Prep DCF Modeling</dd></div></dl></div></div></section>
+<section class="sec soft" id="work"><div class="wrap"><p class="eyebrow reveal">Experience</p><h2 class="reveal" style="margin-bottom:40px">Where the numbers came from.</h2><article class="job reveal"><div><h3>Stevens Institute of Technology</h3><small>Graduate and Research Assistant, Hoboken<br>May 2026 to present</small></div><div><div class="big">850</div><small>GitHub contributors classified for ICO research, approximately</small></div>
 <ul><li>Research assistant: analyzed GitHub commit data across more than 100 blockchain ICO projects in Excel, using statistical analysis to identify contribution patterns and classify about 850 developers as internal or external.</li><li>Teaching assistant and grader: Statistics, Human Centered Design of AI Artifacts, and Organizational Behavior.</li></ul></article>
-<article class="job"><div><h3>REA Group (Housing.com)</h3><small>Senior Account Manager, Bengaluru<br>Mar 2023 to Jul 2025</small></div><div><div class="big">100+</div><small>live client properties whose budgets I allocated and tracked</small></div>
+<article class="job reveal"><div><h3>REA Group (Housing.com)</h3><small>Senior Account Manager, Bengaluru<br>Mar 2023 to Jul 2025</small></div><div><div class="big">100+</div><small>live client properties whose budgets I allocated and tracked</small></div>
 <ul><li>Performed ROI analysis on client ad spend, measuring closings, call volume and conversion rates, worked with the marketing team to optimize spend and targeting, and presented results and recommendations to clients.</li><li>Allocated client budgets across more than 100 live properties, including one account at $8K to $9K a month, and tracked performance by location and buyer budget.</li><li>Managed a portfolio of more than 60 accounts generating approximately $200K in annual revenue, met monthly targets, exceeded them at quarter ends, and earned the MVP award three times.</li></ul></article>
-<article class="job"><div><h3>IndiaMART InterMESH</h3><small>Team Manager, Bengaluru<br>Feb 2022 to Mar 2023</small></div><div><div class="big">270</div><small>client onboarding target beaten in 7.5 months instead of 9</small></div>
+<article class="job reveal"><div><h3>IndiaMART InterMESH</h3><small>Team Manager, Bengaluru<br>Feb 2022 to Mar 2023</small></div><div><div class="big">270</div><small>client onboarding target beaten in 7.5 months instead of 9</small></div>
 <ul><li>Led a team of five to seven people to 40 to 45 client onboardings a month, a branch record, tracking team KPIs against target and client performance.</li><li>Earned early promotion to Senior Account Manager, Key Accounts, with an annual target of approximately $500K.</li></ul></article>
-<article class="job"><div><h3>Forbes Marshall</h3><small>Marketing Engineer, Bengaluru<br>Mar 2021 to Feb 2022</small></div><div><div class="big">50+</div><small>OEM and distributor accounts across Karnataka</small></div>
+<article class="job reveal"><div><h3>Forbes Marshall</h3><small>Marketing Engineer, Bengaluru<br>Mar 2021 to Feb 2022</small></div><div><div class="big">50+</div><small>OEM and distributor accounts across Karnataka</small></div>
 <ul><li>Built ROI and payback analyses weighing equipment cost against projected savings, benchmarked against competitor proposals, to support client CAPEX decisions.</li><li>Generated approximately $450K in revenue, exceeding the annual target, across accounts serving the dairy, brewery and rice industries.</li></ul></article>
-<article class="job"><div><h3>Armstrong International</h3><small>Solution Sales Engineer, Visakhapatnam<br>Sep 2019 to Mar 2021</small></div><div><div class="big">$400K</div><small>in projected annual fuel savings, approximately, from more than 15 energy audits</small></div>
+<article class="job reveal"><div><h3>Armstrong International</h3><small>Solution Sales Engineer, Visakhapatnam<br>Sep 2019 to Mar 2021</small></div><div><div class="big">$400K</div><small>in projected annual fuel savings, approximately, from more than 15 energy audits</small></div>
 <ul><li>Conducted more than 15 energy audits for pharmaceutical, chemical, food and beverage, and power plants, building business cases with five year savings projections to support CAPEX investment decisions.</li><li>Designed and sized steam systems for new plant expansions, from P&amp;IDs to valves, steam traps and heat pumps.</li><li>Generated over $293K in revenue.</li></ul></article>
-<article class="job"><div><h3>IndiaMART InterMESH</h3><small>Sales Executive, Bengaluru<br>Jun 2019 to Sep 2019</small></div><div><div class="big">120+</div><small>B2B clients engaged each day by phone and on site</small></div>
-<ul><li>Engaged 120 to 130 B2B clients a day through calls and on site consultations, and onboarded them digitally.</li></ul></article></section>
-
-<style>
-.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px}.sk div{border-top:2px solid var(--accent);padding-top:16px}.sk ul{list-style:none;margin:12px 0 0;padding:0}.sk li{padding:8px 0;border-bottom:1px solid var(--rule)}
-@media(max-width:640px){.sk{grid-template-columns:minmax(0,1fr)}}
-#contact{background:var(--field);color:var(--ink);border-top:1px solid var(--rule)}#contact h2{margin-bottom:14px}#contact .mail{display:inline-block;color:var(--ink);font:clamp(20px,3.6vw,38px)/1.3 "Libre Caslon Text",Georgia,serif;margin-top:22px;overflow-wrap:anywhere}
-#contact .row{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:22px}#contact .row a{color:var(--ink)}#contact button{font:500 16px Inter,sans-serif;min-height:44px;padding:0 18px;background:var(--ink);color:#fff;border:0;cursor:pointer}
-footer{font-size:14px;color:var(--mute)}footer.band{padding-block:24px}
-</style>
-<section class="band" id="skills"><h2>Skills</h2><div class="sk"><div><h3>Modeling and valuation</h3><ul><li>Three statement modeling</li><li>Discounted cash flow</li><li>Comparable company analysis</li><li>ROI and CAPEX modeling</li></ul></div>
+<article class="job reveal"><div><h3>IndiaMART InterMESH</h3><small>Sales Executive, Bengaluru<br>Jun 2019 to Sep 2019</small></div><div><div class="big">120+</div><small>B2B clients engaged each day by phone and on site</small></div>
+<ul><li>Engaged 120 to 130 B2B clients a day through calls and on site consultations, and onboarded them digitally.</li></ul></article></div></section>
+<section class="sec" id="skills"><div class="wrap"><p class="eyebrow reveal">Skills</p><h2 class="reveal">The toolkit.</h2><div class="sk reveal"><div><h3>Modeling and valuation</h3><ul><li>Three statement modeling</li><li>Discounted cash flow</li><li>Comparable company analysis</li><li>ROI and CAPEX modeling</li></ul></div>
 <div><h3>Analysis</h3><ul><li>Financial statement analysis</li><li>Sensitivity and scenario analysis</li><li>ROI and payback analysis</li><li>Financial research</li></ul></div>
-<div><h3>Tools</h3><ul><li>Advanced Excel</li><li>Bloomberg Terminal</li><li>PitchBook</li><li>PowerPoint and Salesforce</li></ul></div></div></section>
-<section class="band" id="contact"><h2>Get in touch</h2><p>I am glad to talk about roles, projects or markets. I am based in the New York area.</p>
-<a class="mail" href="mailto:pratik.kalghatgi@gmail.com">pratik.kalghatgi@gmail.com</a><div class="row"><button id="copy" type="button">Copy email</button><a href="tel:+12014231921">(201) 423 1921</a><a href="https://www.linkedin.com/in/pratikkalghatgi">LinkedIn</a></div></section></main>
-<footer class="band">Pratik Kalghatgi, 2026. The sample DCF is for illustration and is not investment advice.</footer>
-
+<div><h3>Tools</h3><ul><li>Advanced Excel</li><li>Bloomberg Terminal</li><li>PitchBook</li><li>PowerPoint and Salesforce</li></ul></div></div></div></section>
+<section class="sec soft contact" id="contact"><div class="wrap"><h2 class="reveal">Let’s talk.</h2><p class="lead reveal">I am glad to talk about roles, projects or markets. I am based in the New York area.</p>
+<a class="mail reveal" href="mailto:pratik.kalghatgi@gmail.com">pratik.kalghatgi@gmail.com</a><div class="row reveal"><button id="copy" type="button">Copy email</button><a href="tel:+12014231921">(201) 423 1921</a><a href="https://www.linkedin.com/in/pratikkalghatgi">LinkedIn</a></div></div></section></main>
+<footer><div class="wrap">Pratik Kalghatgi, 2026. The sample DCF is for illustration and is not investment advice.</div></footer>
 <script>{
 const $=i=>document.getElementById(i),W=[8,9,10,11],T=[2,2.5,3,3.5];
 const dcf=(g1,m,w,t)=>{let rev=100,pv=[];for(let y=1;y<=10;y++){const g=g1+(t-g1)*(y-1)/9,next=rev*(1+g);pv.push((next*m*.79-(next-rev)/2)/(1+w)**y);rev=next}
@@ -134,4 +130,6 @@ const draw=()=>{const g=$('growth').value/100,m=$('margin').value/100;$('gOut').
 ['growth','margin'].forEach(i=>$(i).addEventListener('input',draw));
 $('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('pratik.kalghatgi@gmail.com');e.target.textContent='Copied'}catch{e.target.textContent='Select the address above to copy'}});
 draw();
-}</script></body></html>
+}</script>
+<script>{const els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(e=>e.classList.add('in'))}else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e))}}</script>
+</body></html>
